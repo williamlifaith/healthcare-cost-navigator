@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.env
+.env.*
+# Data files (do NOT commit large CSVs)
+MUP_INP_RY24_P03_V10_DY22_PrvSvc.csv
+*.csv
+# Docker / editor
+*.log
+.vscode/
+.DS_Store
